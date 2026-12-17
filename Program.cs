@@ -1,16 +1,11 @@
-﻿int[] scores = { 74, 91, 58, 83, 67, 100, 42 };
+﻿int[] temperatures = { 18, 7, 23, 4, 15, 9 };
 
-Array.Sort(scores);
-Array.Reverse(scores);
+Console.WriteLine("Исходные температуры:");
+Console.WriteLine(string.Join(", ", temperatures));
 
-Console.WriteLine("Рейтинг по убыванию:");
-Console.WriteLine(string.Join(", ", scores));
-Console.WriteLine($"Первый (максимальный) элемент: {scores[0]}");
-Console.WriteLine($"Последний (минимальный) элемент: {scores[scores.Length - 1]}");
+Array.Sort(temperatures);
 
-int[] prices = { 450, 120, 780, 230, 560, 310 };
-Array.Sort(prices);
-Array.Reverse(prices);
-
-Console.WriteLine("Цены от дорогих к дешёвым:");
-Console.WriteLine(string.Join(", ", prices));
+Console.WriteLine("Отсортированные по возрастанию:");
+Console.WriteLine(string.Join(", ", temperatures));
+Console.WriteLine($"Самая низкая температура: {temperatures[0]}");
+Console.WriteLine($"Самая высокая температура: {temperatures[temperatures.Length - 1]}");
