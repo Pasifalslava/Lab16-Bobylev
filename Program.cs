@@ -1,23 +1,16 @@
-﻿int[] numbers = { 15, 3, 21, 8, 1, 12 };
+﻿int[] scores = { 74, 91, 58, 83, 67, 100, 42 };
 
-for (int i = 0; i < numbers.Length - 1; i++)
-{
-    for (int j = 0; j < numbers.Length - 1; j++)
-    {
-        if (numbers[j] < numbers[j + 1])
-        {
-            int temp = numbers[j];
-            numbers[j] = numbers[j + 1];
-            numbers[j + 1] = temp;
-        }
-    }
-}
+Array.Sort(scores);
+Array.Reverse(scores);
 
-Console.WriteLine("Пузырьковая сортировка по убыванию:");
-Console.WriteLine(string.Join(", ", numbers));
+Console.WriteLine("Рейтинг по убыванию:");
+Console.WriteLine(string.Join(", ", scores));
+Console.WriteLine($"Первый (максимальный) элемент: {scores[0]}");
+Console.WriteLine($"Последний (минимальный) элемент: {scores[scores.Length - 1]}");
 
-int[] values = { 42, 15, 7, 33, 21, 7, 18 };
-Array.Sort(values);
+int[] prices = { 450, 120, 780, 230, 560, 310 };
+Array.Sort(prices);
+Array.Reverse(prices);
 
-Console.WriteLine("Array.Sort по возрастанию:");
-Console.WriteLine(string.Join(", ", values));
+Console.WriteLine("Цены от дорогих к дешёвым:");
+Console.WriteLine(string.Join(", ", prices));
